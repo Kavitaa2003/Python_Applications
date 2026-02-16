@@ -1,0 +1,15 @@
+# Accept : Multiple Parameter
+# Return : Multiple Value (11,21,51)
+def Marvellous1(Value1, Value2):    #positional argument
+    print("Inside Marvellous1 : ",Value1, Value2)
+    return 11,21,51
+
+def main():
+    Result1 = None
+    Result2 = None
+    Result3 = None
+    Result1,Result2,Result3 = Marvellous1("Pyhton",21)
+    print("Return Values is : ",Result1,Result2,Result3)
+    
+if __name__ == "__main__" :
+    main()  
